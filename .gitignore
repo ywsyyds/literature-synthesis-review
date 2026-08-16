@@ -1,0 +1,6 @@
+# 运行产物不入库(综述、笔记、提取文本)
+outputs/
+md/
+notes/
+reviews/
+*.log
